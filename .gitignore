@@ -1,0 +1,23 @@
+# Archivos compilados
+**/out/
+**/build/
+**/.gradle/
+*.class
+
+# Configuración local del IDE
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/caches/
+
+# Configuración local de Android
+**/local.properties
+**/.kotlin/
+**/.cxx/
+
+# Archivos de firma
+*.jks
+*.keystore
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
